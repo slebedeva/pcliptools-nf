@@ -5,6 +5,9 @@ Nextflow pipeline for PAR-CLIP QC on nf-core/clipseq output
 
     ./run.sh -params-file params.yaml [-resume]   # start from params.example.yaml
 
+`run.sh` pulls `slebedeva/pcliptools-nf` at release `v0.1.0`; pick another tag or commit with
+`PCLIPTOOLS_NF_REV=<tag-or-sha> ./run.sh ...`. To test local changes: `nextflow run . -profile singularity ...`.
+
 Runs on SLURM (`smp`) with singularity; all caches/work/tmp go to `/scratch/$USER/nf`
 (`NF_SCRATCH=... ./run.sh` to relocate). Required inputs: `manifest`, `bam_dir`, `fasta` (+`.fai`), `chrom_sizes`, `gtf`.
 Manifest: `sample<TAB>group`, `#` lines ignored;
