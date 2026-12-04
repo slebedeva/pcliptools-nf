@@ -1,0 +1,8 @@
+# Copy to params.yaml, edit, and run: ./run.sh -params-file params.yaml
+manifest:     /path/to/samples_manifest.tsv   # sample<TAB>group, no header
+bam_dir:      /path/to/bams                   # <sample>.genomeUnique.dedup.bam + .bai
+fasta:        /path/to/genome.fa              # needs genome.fa.fai next to it
+chrom_sizes:  /path/to/genome.fa.sizes
+gtf:          /path/to/annotation.gtf         # Ensembl-style, peak calling only
+outdir:       results
+peak_group:   PAR-CLIP

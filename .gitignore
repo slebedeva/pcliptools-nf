@@ -1,0 +1,17 @@
+# Nextflow runtime
+.nextflow/
+.nextflow.log*
+work/
+results/
+timeline*.html
+report*.html
+trace*.txt
+dag*.*
+
+# containers
+*.sif
+*.img
+
+# local params (keep params.example.yaml)
+params.yaml
+samples_manifest.tsv
