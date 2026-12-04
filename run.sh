@@ -9,7 +9,7 @@ set -euo pipefail
 
 NF_SCRATCH="${NF_SCRATCH:-/scratch/$USER/nf}"
 PCLIPTOOLS_NF_REPO="${PCLIPTOOLS_NF_REPO:-slebedeva/pcliptools-nf}"
-PCLIPTOOLS_NF_REV="${PCLIPTOOLS_NF_REV:-v0.1.0}"   # tag or commit SHA
+PCLIPTOOLS_NF_REV="${PCLIPTOOLS_NF_REV:-v0.1.1}"   # tag or commit SHA
 export NXF_HOME="${NF_SCRATCH}/home"
 export NXF_WORK="${NF_SCRATCH}/work"
 export NXF_TEMP="${NF_SCRATCH}/tmp"
